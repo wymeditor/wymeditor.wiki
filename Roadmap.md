@@ -18,7 +18,7 @@ In the current stable version there's a HTML parser and a CSS parser. In 2.0 we'
  * Get rid of the innerHtml dependency
 
 #### New features
- * Custom inline controls (GH: [http://github.com/mrlundis/wymeditor/issues/#issue/1 #1])
+ * Inline controls
  * Place holders for forms/flash/dynamic content
 
 #### Issues to fix
@@ -43,9 +43,9 @@ The SAPI could also be released as a standalone jQuery plug-in, as it could be u
  * A more solid API
 
 #### Resources 
- * [http://code.google.com/p/ierange/]
- * [https://developer.mozilla.org/en/DOM/Selection]
- * [https://developer.mozilla.org/en/DOM:range]
+ * [[http://code.google.com/p/ierange/]]
+ * [[https://developer.mozilla.org/en/DOM/Selection]]
+ * [[https://developer.mozilla.org/en/DOM:range]]
 
 
 ### Step 3: the editor core 
