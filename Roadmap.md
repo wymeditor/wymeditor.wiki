@@ -1,13 +1,13 @@
 # Roadmap for WYMeditor 2.0 (draft)
 Version 2.0 of WYMeditor will be a complete rewrite fixing a lot of the issues with the current stable version.
 
-Version 2.0 can be grouped in to four major components: the Selection API or SAPI, the Editor core, the HTML, DOM and CSS parsers and the UI. For a full reference see the proposed [[Architecture]]. These four components also make up the four steps we'll need to complete before we release version 2.0. Of course these steps overlap somewhat, and it's possible to work on several of these things in parallel.  
+Version 2.0 can be grouped in to four major components: the Selection API or SAPI, the Editor core, the HTML, DOM and CSS parsers and the UI. For a full reference see the [proposed architecture](Proposed Architecture). These four components also make up the four steps we'll need to complete before we release version 2.0. Of course these steps overlap somewhat, and it's possible to work on several of these things in parallel.  
 
 ## General goals
  * Separate the different areas of WYMeditor from each other, making it more modular
  * Implementing a solid event system
  * Documenting the WYMeditor source more thoroughly
- * A more consistent source code (through the [wiki:2.0/CodingGuidelines Coding Guidelines])
+ * A more consistent source code (through the [[Coding Standard]])
 
 ## The roadmap
 ### Step 1: the HTML, DOM and CSS parsers
@@ -26,55 +26,54 @@ In the current stable version there's a HTML parser and a CSS parser. In 2.0 we'
  * innerHtml: Insertion of script elements doesn't work 
 
 #### Resources
- * [http://ejohn.org/blog/pure-javascript-html-parser/]
- * [http://www.stevetucker.co.uk/page-innerxhtml.php]
+ * [[http://ejohn.org/blog/pure-javascript-html-parser/]]
+ * [[http://www.stevetucker.co.uk/page-innerxhtml.php]]
 
-[[BR]]
-=== Step 2: the selection API ===
+### Step 2: the selection API 
 The SAPI in the current stable version is rather incomplete. To make things easier the excellent IERange library will be used for Internet Explorer compatibility.
 
 The SAPI could also be released as a standalone jQuery plug-in, as it could be useful to a lot of other people and projects. 
 
-==== Goals ====
+#### Goals 
  * Define a general jQuery plugin for selections and ranges, and integrate the plugin with WYMeditor
  * Creating a consistent API that can be used for manipulating content 
 
-==== New features ====
+#### New features 
  * Save and restore selections, allowing support for modal dialogues and the like
  * A more solid API
 
-==== Resources ====
+#### Resources 
  * [http://code.google.com/p/ierange/]
  * [https://developer.mozilla.org/en/DOM/Selection]
  * [https://developer.mozilla.org/en/DOM:range]
 
-[[BR]]
-=== Step 3: the editor core ===
+
+### Step 3: the editor core 
 In 2.0 we'll be moving away from designMode in favour of contentEditable. This will not only reduce the complexity a lot, I will also open up a lot of new interesting possibilities. Through easier interaction with external scripts things such as drag an drop, placeholders and the like are a lot easier to achieve.
 
-==== Goals ====
+#### Goals 
  * Move away from designMode in favour of contentEditable
  * Solid event handling
  * New features
  * onChange/isDirty functionality (#138)
 
-==== Issues to fix ====
+#### Issues to fix 
  * Support for different block level elements (#152, #178)
 
-[[BR]]
-=== Step 4: the UI ===
+
+### Step 4: the UI 
 The goal is to create a new clean looking, extendable and skinnable UI that's completely separated the WYMeditor core. This would allow the developer to completely replace the default UI with another one, opening up a lot of different integration possibilities.
 
-==== Goals ====
+#### Goals 
  * Create a new clean looking and consistent UI
  * Separate the UI from the editor core
  * Make it extendable and skinnable
  * Make it more user friendly through on-screen help and well thought out layout, features and  (visual) feedback
 
-==== New features ====
+#### New features 
  * One toolbar for several editor instances (#97)
  * Modal dialogues (#63)
 
-==== Issues to fix ====
+#### Issues to fix 
  * Link editing (#69)
  * Block level elements inside list items (#135)
