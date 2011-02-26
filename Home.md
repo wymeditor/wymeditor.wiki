@@ -3,4 +3,4 @@
 * [[Coding Standard]] 
 
 ## The past
-Please see the [http://trac.wymeditor.org/trac/wiki](Trac site) for now.
+Please see the [Trac site](http://trac.wymeditor.org/trac/wiki) for now.
