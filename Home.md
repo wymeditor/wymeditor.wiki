@@ -1,6 +1,7 @@
 ## The future (2.0)
 * [[Roadmap]] 
-* [[Coding Standard]] 
+* [[Coding Standard]]
+* [[Contributing]]
 
-## The past
+## The past (1.0 and below)
 Please see the [Trac site](http://trac.wymeditor.org/trac/wiki) for now.
