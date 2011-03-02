@@ -11,4 +11,6 @@
 6. Make sure your code is up to date (see below) and if everything is fine push your changes to GitHub (`git push origin <your branch>`) and send a _Pull Request_.
 
 ## Staying up to date
-If your fork or local branch falls behind the official upstream repository please do a `git pull` and then `rebase` to make sure your changes applies cleanly – otherwise your pull request might not be accepted. 
+If your fork or local branch falls behind the official upstream repository please do a `git fetch` and then `merge` or `rebase` to make sure your changes will apply cleanly – otherwise your pull request will not be accepted. 
+
+See the [GitHub help section](http://help.github.com/) for further details.
