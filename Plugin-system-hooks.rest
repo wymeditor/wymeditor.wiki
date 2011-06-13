@@ -1,3 +1,7 @@
+==========================
+Plugin System Architecture
+==========================
+
 A proper plugin system should provide one obvious way to perform all of the common things that plugins do. It should still be possible, however, to use plain javascript to do uncommon things.
 
 =====
@@ -5,6 +9,12 @@ Goals
 =====
 
 * Plugins should read such that someone who understands javascript should be able to follow along without   knowing all of the details of the plugin API. This means that a little more "boilerplate" is better than   magic and explicit is better than implicit. An example of explicit ::
+
+    function TableEditor(name, wymeditor, options) {
+        this.name = name;
+        this.wymeditor = wymeditor;
+        this.options = options;
+    }
 
     TableEditor.prototype.init = function() {
         this.editor.addButton({'name': 'AddRow', 'title': 'Add Row', 'cssClass': 'wym_tools_addrow'});
@@ -14,7 +24,7 @@ Goals
         var tableEditor = this;
         var wym = this.wymeditor;
 
-        wym.buttons['AddRow'].find().click(function(evt) {
+        wym.buttons.getButton('AddRow').find().click(function(evt) {
             return tableEditor.handleAddRowClick(evt);
         });
     }
@@ -50,4 +60,37 @@ API
 ===
 
 WYMeditor.plugins.addPlugin(<pluginName>, <pluginFunction>, <configurationObject>);
+
+WYMeditor.plugins.getPlugin(<pluginName>);
+
+WYMeditor.buttons.addButton(<options>);
+
+WYMeditor.buttons.getButton(<buttonName>);
+
+WYMeditor.buttons.removeButton(<buttonName>);
+
+WYMeditor.dialogs.createDialog(<dialogName>, <options>, <callback>);
+
+WYMeditor.dialogs.destroyDialog(<dialogName>, <options>, <callback>);
+
+WYMeditor.addXhtmlCleanup(<cleanupName>, <cleanupFunction>);
+
+WYMeditor.removeXhtmlCleanup(<cleanupName>);
+
+WYMeditor.addDomCleanup(<cleanupName>, <cleanupFunction>);
+
+WYMeditor.removeDomCleanup(<cleanupName>);
+
+NOTE:: Methods below here already exist
+
+WYMeditor.editor.findUp();
+WYMeditor.editor.container();
+WYMeditor.editor.update();
+WYMeditor.editor.html();
+WYMeditor.editor.xhtml();
+WYMeditor.editor.switchTo();
+WYMeditor.editor.wrap();
+WYMeditor.editor.unwrap();
+WYMeditor.editor.setFocusToNode();
+WYMeditor.editor.exec(<commandName>);
 
