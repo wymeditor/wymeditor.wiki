@@ -1,0 +1,53 @@
+A proper plugin system should provide one obvious way to perform all of the common things that plugins do. It should still be possible, however, to use plain javascript to do uncommon things.
+
+=====
+Goals
+=====
+
+* Plugins should read such that someone who understands javascript should be able to follow along without   knowing all of the details of the plugin API. This means that a little more "boilerplate" is better than   magic and explicit is better than implicit. An example of explicit ::
+
+    TableEditor.prototype.init = function() {
+        this.editor.addButton({'name': 'AddRow', 'title': 'Add Row', 'cssClass': 'wym_tools_addrow'});
+    }
+
+    TableEditor.prototype.bindEvents = function() {
+        var tableEditor = this;
+        var wym = this.wymeditor;
+
+        wym.buttons['AddRow'].find().click(function(evt) {
+            return tableEditor.handleAddRowClick(evt);
+        });
+    }
+
+  An implicit way to do things would be to set up some magically-named class attribute that is automatically   used by WYMeditor at some point during initialization to create these things. 
+* Very little method replacing and attribute mangling of the wymeditor object itself should be necessary.
+* Most/all of a plugins UI actions (creating dialogs, adding buttons etc) should be done through API calls, allowing editor-wide standardization and theming.
+* Plugins should have strong hooks in to actions so that they're able to cleanup the DOM to fix cross-browser problems.
+* All currently-core WYMeditor actions should be migrated to being stand-alone plugins.
+* The plugin API shouldn't be responsible for automatically locating javascript files. The only way to efficiently handle that is on the server side and in the HTML file itself. 
+
+=================
+Enabling a Plugin
+=================
+
+All well-behaving plugins should be explicitly enabled through the ``plugins`` configuration option on editor initialization. Plugins that alter WYMeditor behavior without being explicitly enabled (like the 0.5.x embed plugin) are considered misbehaving.
+
+The ``WYMeditor`` ``plugins`` configuration option is where plugin configuration occurs. This object is an array of objects with the plugin's ``name``, ``func``, and ``options``. For example::
+
+    jQuery('.wymeditor').wymeditor({
+        plugins: [
+            {
+                name: 'table',
+                func: TableEditor,
+                options: {enableCellTabbing: false}
+            }
+        ]
+    });
+
+
+===
+API
+===
+
+WYMeditor.plugins.addPlugin(<pluginName>, <pluginFunction>, <configurationObject>);
+
