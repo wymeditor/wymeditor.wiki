@@ -20,6 +20,7 @@ Inside ``src/`` you also have:
 * ``test/``- Includes both manual and unit tests. The manual tests in the .html files has various editor configurations and combinations of plugins and options.
   * ``unit/``- Here lives the automated test suite which makes it possible to make a change without breaking 90 other things. The unit test suite is based on qUnit.
 
+-------
 core.js
 -------
 
@@ -27,6 +28,7 @@ This is the core of the project including the definition of the WYMeditor namesp
 
 The most important object in core is ``WYMeditor.editor()`` which is the object/function that ``jquery.fn.wymeditor()`` farms out to for all of the work of actually building the editor. ``WYMeditor.editor()`` does the basic job of building the ``options`` object (which for most cases is 99% the defaults), locating your javascript files and calling ``init()`` (which is defined in ``editor/base.js`` for the heavy lifting.
 
+---------
 parser.js
 ---------
 
@@ -38,16 +40,18 @@ Here be dragons. ``parser.js`` is fundamentally responsible for taking in whatev
 4. A SAX-style listener to clean up the xhtml as its parsed (this does most of the magic for guessing how to fix broken html)
 5. A CSS-specifc lexer and parser. This is mostly just used to take in css configuration options.
 
+-------
 editor/
 -------
 
 This folder is where most of the magic happens. It includes ``base.js`` for doing most of the heavy lifting and anything that can be done in a cross-browser manner. You also then have all of your browser-specific editor subclasses (not technically, but they function in that capacity) to handle all of the fun browser-specific quirks.
 
 editor/base.js
-~~~~~~~~~~~~~~
+--------------
 
 This is where the heavy lifting happens around user interaction and what most would consider the actual editor. It takes the options object you created and passed its direction from the ``core.js`` jQuery plugin call and actually creates all of the UI and event listeners that drive the editor. In the ``init()`` it also performs browser detection, chooses the appropriate browser-specific editor subclass and then extends itself with that subclass.
 
+-------
 iframe/
 -------
 
@@ -55,16 +59,19 @@ This folder contains the HTML and CSS that's used to create the actual editor if
 
 Of special interest is the ``wymiframe.css`` file inside your chosen iframe (eg. ``src/wymeditor/iframe/default/wymiframe.css``. This is the file that defines the signature blue background with white boxes around block-level elements and with the little "P, H2, CODE" images in the upper left.
 
+------
 skins/
 ------
 
 The ``skins/`` folder is structured like the ``iframe/`` folder, with folders corresponding to different available skins and a default of ``default``. An editor skin allows customization of the editor controls and UI, separate from the editable area that where a user actually types. The skin generally contains css, js and icons and hooks in to the bare HTML that's produced by ``WYMeditor.editor`` using defined class names that correspond to different controls. The best way to understand and create/edit a skin is to look at the HTML constants defined in ``WYMeditor`` (inside ``core.js``) and compare them to the css/js defined in an existing skin (eg. ``src/wymeditor/skins/default``).
 
+-----
 lang/
 -----
 
 This is where translations to other languages live. Each file defines a specific ``WYMeditor.STRINGS.<language code>`` object with mappings from the english constant to the translated word. 
 
+--------
 plugins/
 --------
 
