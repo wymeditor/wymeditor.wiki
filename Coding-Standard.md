@@ -12,7 +12,7 @@ Please refer to the [Crockford Javascript Code Conventions](http://javascript.cr
 
 #### Variables and Functions
 
-Give variables and function **meaningful names**, use mixedCase (lower CamelCase) for names spanning several words. “Constants” should be in all CAPITAL_LETERS with underscores to separate words.
+Give variables and function **meaningful names**, use mixedCase (lower CamelCase) for names spanning several words. “Constants” should be in all CAPITAL_LETTERS with underscores to separate words.
 Avoid the use of Hungarian Notation, instead make sure to “type” your variables by assigning default values and/or using comments.
 
 Example:
