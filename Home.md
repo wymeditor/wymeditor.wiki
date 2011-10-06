@@ -10,5 +10,8 @@
 Please see the [Trac site](http://trac.wymeditor.org/trac/wiki) for now.
 
 * Getting started with the code base- [[WYMeditor Architecture]]
+* [[Expected Cursor Behavior]]
+
+
 * Future: [[Plugin System Hooks]]
 * Backports of 2.0 fixes/improvements that are ie6 compatible 
