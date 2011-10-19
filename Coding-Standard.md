@@ -7,7 +7,7 @@ The goal of this document is to define a set of general rules regarding the form
 All javascript source should pass the latest stable version of [JSlint](https://github.com/reid/node-jslint) using the options:
 
 ```
-jslint --es5 false --white
+jslint --es5 false --white --indent 4
 ```
 
 ## Follow Crockford Javascript Code Conventions
