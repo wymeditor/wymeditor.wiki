@@ -2,6 +2,14 @@
 
 The goal of this document is to define a set of general rules regarding the formating and structure of the WYMeditor code as well as defining some best practices. It should also serve as a god starting point for developers that want to contribute code to the WYMeditor project.
 
+## jslint
+
+All javascript source should pass the latest stable version of [JSlint](https://github.com/reid/node-jslint) using the options:
+
+```
+jslint --es5 false --white
+```
+
 ## Follow Crockford Javascript Code Conventions
 
 Please refer to the [Crockford Javascript Code Conventions](http://javascript.crockford.com/code.html) for a set of general rules. The points listed below are not included in Crockford Conventions and/or specific to the WYMeditor project.
