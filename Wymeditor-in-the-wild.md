@@ -3,7 +3,7 @@ There is a list at http://www.wymeditor.org/ which should be migrated here, maki
 ## Open source
 ### Content Management Systems
  * [Django-CMS](https://www.django-cms.org/)
- * [Drupal](https://github.com/wymeditor/drupal-wymeditor) adds support for WYMeditor to the [Wysiwyg module](http://drupal.org/project/wysiwyg)
+ * [Drupal](https://github.com/wymeditor/drupal-wymeditor), via the [Wysiwyg module](http://drupal.org/project/wysiwyg)
  * [Frog CMS](http://www.madebyfrog.com/), plugin available [here](https://github.com/them/frog_wymeditor/tree)
  * [MediaWiki](http://www.mediawiki.org/wiki/Extension:MeanEditor)
  * [Midgard CMS Framework](http://www.midgard-project.org/)
