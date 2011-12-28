@@ -1,4 +1,4 @@
-There is a list at http://www.wymeditor.org/ which should be migrated here, making it easier to keep it relevant and up to date. Please migrate or add links to working integrations. 
+There was [a list on the old site](http://web.archive.org/web/20110723192814/http://www.wymeditor.org/) which should be migrated here, making it easier to keep it relevant and up to date. Please migrate or add links to working integrations. 
 
 ## Open source
 ### Content Management Systems
