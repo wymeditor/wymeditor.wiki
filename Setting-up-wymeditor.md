@@ -9,7 +9,7 @@ You need to have jQuery setup before setting up wymeditor, for details see here
 
 2) Copy the folder ´src/wymeditor´ to your websites directory.
 
-3) Include the file 'wymeditor/core.js' in your HTML:
+3) Include the file 'wymeditor/core.js' in your HTML. You only need to include the core, when you first initialise an editor it will automatically include anything else it needs.
 
         <script type="text/javascript" src="/js/jquery/wymeditor/core.js"></script>
 
