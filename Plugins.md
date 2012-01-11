@@ -1,5 +1,5 @@
 # Plugins
-WYMeditor 0.5 package includes a simple plugin which demonstrates how easy it is to write plugins for WYMeditor.
+The WYMeditor includes a simple plugin which demonstrates how easy it is to write plugins for WYMeditor. See [[Plugin-system-hooks]] for more details.
 
 _Note: Next versions will use a more advanced events handling architecture which will allow a better interaction between plugins and the editor._
 
