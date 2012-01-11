@@ -1,0 +1,37 @@
+# Plugins
+WYMeditor 0.5 package includes a simple plugin which demonstrates how easy it is to write plugins for WYMeditor.
+
+_Note: Next versions will use a more advanced events handling architecture which will allow a better interaction between plugins and the editor._
+
+# Writing your own plugins
+See [[Writing Plugins]] for more info on creating your own plugins.
+
+# Plugins include in the download
+
+## embed
+Add Description
+
+## fullscreen
+Add Description
+
+## hovertools
+
+This plugin improves visual feedback by:
+
+displaying a tool's title in the status bar while the mouse hovers over it.
+changing background color of elements which match a condition, i.e. on which a class can be applied.
+
+## list
+Add Description
+
+## rdfa
+Add Description
+
+## resizable
+Add Description
+
+## table
+Add Description
+
+## tidy
+Add Description
