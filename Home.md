@@ -10,6 +10,8 @@
 * [[Running the Examples Locally]]
 * [[Setting up WYMeditor]]
 * [[Customization]]
+* [[API]]
+* [[Plugins]]
 
 Please also [see the Trac site](http://trac.wymeditor.org/trac/wiki) for now.
 
