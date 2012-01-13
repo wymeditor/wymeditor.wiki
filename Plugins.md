@@ -35,3 +35,10 @@ Add Description
 
 ## tidy
 Add Description
+
+# Third-party plugins
+
+## modal_dialog (by samuelcole)
+http://trac.wymeditor.org/trac/attachment/ticket/63/jquery.wymeditor.modal_dialog.js
+
+Replaces the default dialog behaiour (new window) with a modal dialog. Known bug in IE, more information here: http://trac.wymeditor.org/trac/ticket/63
