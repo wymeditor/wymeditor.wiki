@@ -4,13 +4,13 @@ The WYMeditor includes a simple plugin which demonstrates how easy it is to writ
 _Note: Next versions will use a more advanced events handling architecture which will allow a better interaction between plugins and the editor._
 
 # Using a plugin
-To use a plugin you need to include it's script file using a <script> tag and then initialize it in the postInit function, passed as an option when you call $().wymeditor().
+To use a plugin you need to include it's script file using a <script> tag and then initialize it (passing an instance of wym) in the postInit function, passed as an option when you call $().wymeditor().
 
     postInit: function(wym) {
       //activate the 'tidy' plugin, which cleans up the HTML
       //'wym' is the WYMeditor instance
       var wymtidy = wym.tidy();
-      wymtidy.init();
+      wymtidy.init(wym);
     }
 
 # Writing your own plugins
