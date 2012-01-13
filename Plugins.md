@@ -36,7 +36,17 @@ Add Description
 ## tidy
 Add Description
 
-# Third-party plugins
+# Using third-party plugins
+To use a third party plugin (or one you've written yourself) you need to create and init it in the postInit function, passed as an option when you call $().wymeditor().
+
+    postInit: function(wym) {
+      //activate the 'tidy' plugin, which cleans up the HTML
+      //'wym' is the WYMeditor instance
+      var wymtidy = wym.tidy();
+      wymtidy.init();
+    }
+
+# List of third party plugins
 
 ## modal_dialog (by samuelcole)
 http://trac.wymeditor.org/trac/attachment/ticket/63/jquery.wymeditor.modal_dialog.js
