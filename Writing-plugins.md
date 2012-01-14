@@ -30,4 +30,7 @@ tools.
 the jQuery selector, `wym.status()` displays a message in the status
 bar.
 
+# Adding a button to the tool bar
+
+
 (work in progress)
