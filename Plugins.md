@@ -12,6 +12,7 @@ To use a plugin you need to include it's script file using a `<script>` tag and 
       //activate the 'tidy' plugin, which cleans up the HTML
       //'wym' is the WYMeditor instance
       var wymtidy = wym.tidy();
+      // You may also need to run some init functions on the plugin, however this depends on the plugin.
       wymtidy.init(wym);
     }
 
