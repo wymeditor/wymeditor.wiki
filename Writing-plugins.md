@@ -1,9 +1,10 @@
 Writing a plugin for WYMeditor is quite easy, if you have a basic knowledge of jQuery and Object Oriented Programming in Javascript.
 
-Once you decide the name for your plugin you should create a folder of that name in the plugins folder and then a file called jquery.wymeditor. You need to include this file in your HTML in a <script> tag. For more details on using plugins see [Plugins].
+Once you decide the name for your plugin you should create a folder of that name in the plugins folder and then a file called jquery.wymeditor.__plugin_name__.js. You need to include this file in your HTML using a `<script>` tag. For more details on using plugins see [[Plugins]].
 
 # Example plugin
 
+      // wymeditor/plugins/hovertools/jquery.wymeditor.hovertools.js
       // Extend WYM
       Wymeditor.prototype.hovertools = function() {
 		  var wym = this;
