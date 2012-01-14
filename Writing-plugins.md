@@ -32,5 +32,22 @@ bar.
 
 # Adding a button to the tool bar
 
+    // Find the editor box
+    var wym = this,
+        $box = jQuery(this._box);
+
+    //construct the button's html
+    var html = '' +
+        "<li class='wym_tools_fullscreen'>" +
+            "<a name='Fullscreen' href='#' " +
+                "style='background-image: url(" +
+                    wym._options.basePath +
+                    "plugins/fullscreen/icon_fullscreen.gif)'>" +
+                "Fullscreen" +
+            "</a>" +
+        "</li>";
+    //add the button to the tools box
+    $box.find(wym._options.toolsSelector + wym._options.toolsListSelector)
+        .append(html);
 
 (work in progress)
