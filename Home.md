@@ -9,7 +9,7 @@
 
 * [[Running the Examples Locally]]
 * [[Setting up WYMeditor]]
-* [[Customization]]
+* [[Customization]] (Options)
 * [[API]]
 * [[Plugins]]
 
