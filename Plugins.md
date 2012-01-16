@@ -64,3 +64,15 @@ Add Description
 http://trac.wymeditor.org/trac/attachment/ticket/63/jquery.wymeditor.modal_dialog.js
 
 Replaces the default dialog behaiour (new window) with a modal dialog. Known bug in IE, more information here: http://trac.wymeditor.org/trac/ticket/63
+
+## alignment (by Patabugen)
+
+https://gist.github.com/1619032
+
+Adds buttons to allow the adding and removing of classes which can be used to set the alignment on text.
+
+## site_links (by Patabugen)
+
+https://gist.github.com/1619044
+
+A plugin to add a dropdown of links to the Links dialog, especially for making it easier to link to your own site (or any other predefined set).
