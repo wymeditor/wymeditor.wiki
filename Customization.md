@@ -169,7 +169,7 @@ $('.wymeditor').wymeditor({ stylesheet: 'stylesheet.css' });
 ~~~~
 
 Use [this example
-stylesheet](http://files.wymeditor.org/wymeditor/trunk/src/examples/styles.css)
+stylesheet](https://github.com/wymeditor/wymeditor/blob/master/src/examples/styles.css)
 as a reference.
 
 **editorStyles**
