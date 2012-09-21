@@ -76,3 +76,9 @@ Adds buttons to allow the adding and removing of classes which can be used to se
 https://gist.github.com/1619044
 
 A plugin to add a dropdown of links to the Links dialog, especially for making it easier to link to your own site (or any other predefined set).
+
+## Catch Paste
+
+Force automatic "Paste From Word" usage so that all pasted content is properly cleaned.
+
+http://forum.wymeditor.org/forum/viewtopic.php?f=2&t=676
