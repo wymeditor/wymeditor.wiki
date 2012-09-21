@@ -17,7 +17,7 @@ Please also [see the Trac site](http://trac.wymeditor.org/trac/wiki) for now.
 
 **Developers**
 
-* [[Getting started with the code base]](WYMeditor-Architecture)
+* [[WYMeditor Architecture]]
 * [[Expected Cursor Behavior]]
 * Target for [[Insertion Functions]]
 * Future: [[Plugin System Hooks]]
