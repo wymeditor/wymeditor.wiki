@@ -2,7 +2,7 @@ There was [a list on the old site](http://web.archive.org/web/20110723192814/htt
 
 ## Open source
 ### Content Management Systems
- * [django-CMS](https://www.django-cms.org/)
+ * [django CMS](https://www.django-cms.org/)
  * [Drupal](https://github.com/wymeditor/drupal-wymeditor), via the [Wysiwyg module](http://drupal.org/project/wysiwyg)
  * [Frog CMS](http://www.madebyfrog.com/), plugin available [here](https://github.com/them/frog_wymeditor/tree)
  * [MediaWiki](http://www.mediawiki.org/wiki/Extension:MeanEditor)
