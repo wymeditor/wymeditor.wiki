@@ -61,9 +61,14 @@ Add Description
 
 ## modal_dialog (by samuelcole)
 
-http://trac.wymeditor.org/trac/attachment/ticket/63/jquery.wymeditor.modal_dialog.js
+<del>http://trac.wymeditor.org/trac/attachment/ticket/63/jquery.wymeditor.modal_dialog.js</del>
+New URL
+https://github.com/samuelcole/modal_dialog
 
-Replaces the default dialog behaiour (new window) with a modal dialog. Known bug in IE, more information here: http://trac.wymeditor.org/trac/ticket/63
+Replaces the default dialog behaiour (new window) with a modal dialog. Known bug in IE, more information here: 
+<del>http://trac.wymeditor.org/trac/ticket/63</del> 
+New URL
+https://github.com/wymeditor/wymeditor/issues/67
 
 ## alignment (by Patabugen)
 
