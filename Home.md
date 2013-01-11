@@ -21,7 +21,8 @@ Please also [see the Trac site](http://trac.wymeditor.org/trac/wiki) for now.
 * [[Expected Cursor Behavior]]
 * Target for [[Insertion Functions]]
 * Future: [[Plugin System Hooks]]
-* Backports of 2.0 fixes/improvements that are ie6 compatible 
+* Backports of 2.0 fixes/improvements that are ie6 compatible
+* [[Dev Process Improvements]]
 
 ### Version 2.0 (future)
 * [[Roadmap]] 
