@@ -2,7 +2,7 @@ Each release of WYMeditor comes bundled with a set of examples (available online
 
 To test WYMeditor without setting up something like Apache, Nginx or uploading the code to a remote server; open your `wymeditor` directory in a terminal and run:
 
-    python -m SimpleHTTPServer
+    python -m http.server
 
 _On Windows: if the Python executable is not already on your PATH replace "python" with the absolute path to your python.exe, usually something like "C:\Python2X\python.exe"._
 
