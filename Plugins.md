@@ -88,7 +88,7 @@ Can also add a File Upload form to let you upload files right from the Link dial
 
 Float images with classes.
 
-## image_upload
+## image_upload (by Patabugen)
 
 https://bitbucket.org/Patabugen/wymeditor-plugins/src/b8086f955035/plugins/image_upload?at=master
 
