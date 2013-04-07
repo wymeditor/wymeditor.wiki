@@ -72,15 +72,27 @@ https://github.com/wymeditor/wymeditor/issues/67
 
 ## alignment (by Patabugen)
 
-https://gist.github.com/1619032
+https://bitbucket.org/Patabugen/wymeditor-plugins/src/b8086f95503513085c9415fb52b4fcabbfc7e288/plugins/alignment?at=master
 
-Adds buttons to allow the adding and removing of classes which can be used to set the alignment on text.
+Set Text Alignment with classes.
 
 ## site_links (by Patabugen)
 
-https://gist.github.com/1619044
+https://bitbucket.org/Patabugen/wymeditor-plugins/src/b8086f955035/plugins/site_links?at=master
 
 A plugin to add a dropdown of links to the Links dialog, especially for making it easier to link to your own site (or any other predefined set).
+
+Can also add a File Upload form to let you upload files right from the Link dialog.
+
+## image_float (by Patabugen)
+
+Float images with classes.
+
+## image_upload
+
+https://bitbucket.org/Patabugen/wymeditor-plugins/src/b8086f955035/plugins/image_upload?at=master
+
+Adds an Image Upload form to the Insert Image dialog.
 
 ## Catch Paste
 
