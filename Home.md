@@ -14,6 +14,8 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 
 ## Feature Proposals
 
+* [[Structured Heading Plugin]]
+
 ## Plans/Ideas for 2.0
 
 * [[Expected Cursor Behavior]]
@@ -21,7 +23,6 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Future: [[Plugin System Hooks]]
 * [[Dev Process Improvements]]
 * [[Roadmap]] 
-* [[Contributing]]
 * [[Proposed Build Stack]]
 
 ## Ecosystem/Marketing TODO
