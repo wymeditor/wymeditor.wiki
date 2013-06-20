@@ -19,8 +19,15 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Expected Cursor Behavior]]
 * Target for [[Insertion Functions]]
 * Future: [[Plugin System Hooks]]
-* Backports of 2.0 fixes/improvements that are ie6 compatible
 * [[Dev Process Improvements]]
 * [[Roadmap]] 
 * [[Contributing]]
 * [[Proposed Build Stack]]
+
+## Ecosystem/Marketing TODO
+
+* Organize the documentation and remove things that should be on the wiki
+* Rebuild some of the current website pages at the correct places for SEO
+* Get the github.io website to live at wymeditor.org
+* Update the list of plugins, skins and CMS/Framework tools
+* Help RefineryCMS get off their forked version
