@@ -1,30 +1,26 @@
-### General
+## You seem lost. Is everything OK?
 
-* [[Coding Standard]]
-* [[WYMeditor In the Wild]] 
+This wiki is for the development team to spec out and brainstorm on features, process improvements and other proposals for the development of WYMeditor itself. 
 
-### Version 1.0 (and 0.5)
+Anyone else is probably looking for:
+* The [WYMeditor website](http://wymeditor.github.io/wymeditor/)
+* The [WYMeditor documentation](http://wymeditor.readthedocs.org/)
 
-**Getting started**
+We do love having you around though, and it was good seeing you. Don't be a stranger, now! Say hi at one of these places:
 
-* [[Running the Examples Locally]]
-* [[Setting up WYMeditor]]
-* [[Customization]] (Options)
-* [[API]]
-* [[Plugins]]
+* On the [Issue Tracker](https://github.com/wymeditor/wymeditor/issues)
+* On the [WYMeditor forums](http://community.wymeditor.org)
+* In the `#wymeditor` room on freenode IRC
 
-Please also [see the Trac site](http://trac.wymeditor.org/trac/wiki) for now.
+## Feature Proposals
 
-**Developers**
+## Plans/Ideas for 2.0
 
-* [[WYMeditor Architecture]]
 * [[Expected Cursor Behavior]]
 * Target for [[Insertion Functions]]
 * Future: [[Plugin System Hooks]]
 * Backports of 2.0 fixes/improvements that are ie6 compatible
 * [[Dev Process Improvements]]
-
-### Version 2.0 (future)
 * [[Roadmap]] 
 * [[Contributing]]
 * [[Proposed Build Stack]]
