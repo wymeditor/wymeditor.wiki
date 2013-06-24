@@ -26,6 +26,11 @@ Get the plugin working without the shim.
 
 Add the shim for including in IE7.
 
+#### Numbering with stand-alone polyfill
+#### Mimic styling of numbering form CSS counters in editor and raw
+#### Integrate creating and removing numbering in the editor
+#### 
+
 ### Better header selection
 
 Modify the way headers work when using this plugin so that you can only mark an element as a header or not as a header. The heading starts at the same level as the previous heading.
