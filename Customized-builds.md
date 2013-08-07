@@ -14,8 +14,14 @@ The big wins will be:
 
 Use `r.js` to minify and include all of the chosen plugin javascript files to the main file, avoiding a separate HTTP request for each plugin.
 
-* Using something like [grunt-oversprite](https://github.com/iAdramelk/grunt-oversprite) to put all required images in one file so that we don't need 30 HTTP requests just for images
-* In-lining the skin javascript and CSS to the iframe, and using a cache-busting name for the iframe HTML file so that you can safely cache it forever
+### Sprite and compress all of the images
+
+Use something like [grunt-oversprite](https://github.com/iAdramelk/grunt-oversprite) to put all required images in one file so that we don't need 30 HTTP requests just for images. Also use whatever yeoman-build uses to actually perform image compression on that sprite for a payload reduction.
+
+### Inline and cache bust `wymiframe.html`
+
+In-lining the skin javascript and CSS to the iframe, and use a cache-busting name for the iframe HTML file so that you can safely cache it forever.
+Also, by default, use a CDN version of jQuery in the popup windows so that it's more likely to already be cached (although it would be better to just not use popup windows at all, so that we didn't have to worry about that nonsense).
 
 ## Customized Build Site
 
