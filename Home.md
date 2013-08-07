@@ -15,6 +15,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 ## Feature Proposals
 
 * [[Structured Heading Plugin]]
+* [[Customized Builds]]
 
 ## Plans/Ideas for 2.0
 
