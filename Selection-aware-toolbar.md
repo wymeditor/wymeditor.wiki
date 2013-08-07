@@ -32,6 +32,7 @@ In addition to the selectors and matching class, this callback will executed whe
 ### `updateToolbarState`
 
 Write a method called `WYMeditor.editor.prototype.updateToolbarState(selectedElement)` that will:
+
 1. Store the `selectedElement` in a variable on the editor. If the current `selectedElement` matches the previously-stored `selectedElement`, then nothing has changed, so we can just return without performing any of the checks. 
 2. Loop through all of the `toolsItems` 
 3. For any of them that have a `matchSelector`, determine if the selector matches, and turn on and off the appropriate classes. If the `selectedElement` is null, then we can shortcut this by just using the `selectionMismatchClass` everywhere.
