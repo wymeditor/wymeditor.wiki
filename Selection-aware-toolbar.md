@@ -40,15 +40,52 @@ Write a method called `WYMeditor.editor.prototype.updateToolbarState(selectedEle
 
 ### Register event handlers
 
-When any event happens that could change which element is currently selected, we should call:
+#### Custom Event
+
+Ideally, this should be done with [jQuery Custom Events](http://www.sitepoint.com/jquery-custom-events/).
+
+Create an object like:
 ```
-wym.updateToolbarState(wym.selected())
+WYMeditor.EVENTS = {
+    'selectedElementMaybeChanged': 'selectedElementMaybeChanged'
+}
 ```
 
-#### Events To Handle
+#### Triggering the event
 
-We'll need to add hooks so that `updateToolbarState` is called after any of these methods run:
+Call this code whenever the selectedElement might have changed:
+
+```
+$.event.trigger({
+	type: WYMeditor.EVENTS.selectedElementMaybeChanged,
+	selectedElement: wym.selected()
+});
+```
+
+#### Register a handler on that event
+
+Do this once, on editor initialization:
+
+```
+$(document).on(WYMeditor.EVENTS.selectedElementMaybeChanged, function (e){
+    wym.updateToolbarState(e.selectedElement)
+});
+```
+
+#### Events to handle
+
+I think you'll also have to register handlers to fire off the custom event when the following things happen:
+
+* There is a `keyup` and the key is a `wym.keyCanCreateBlockElement`. You can just add this code inside the existing browser-specific `keyup` handlers in `editor/ie.js`, `editor/firefox.js` etc
+* A click anywhere in the body of the iframe
+* A click on the `classSelector`
+
+#### Methods that might change the selectedElement
+
+These methods might change the selectedElement, so will need to trigger our event:
 
 * `wym.exec`
 * `wym.container`
 * `wym.fixBodyHtml`
+
+Perform the trigger code just before they return.
