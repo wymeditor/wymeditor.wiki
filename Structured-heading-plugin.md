@@ -14,33 +14,25 @@ To encourage well-structured content, we should encourage users to take advantag
 
 The real wrinkle is that IE7 doesn't support CSS counters. We'll need to write a javascript shim to mimic counters. [this](http://stackoverflow.com/questions/8212738/css-content-counters-breaks-css-in-ie) will at least allow us to avoid CSS parsing errors in IE7.
 
-## Ticket breakdown
+## Remaining Ticket Breakdown
 
 Ideas for breaking this in to reasonably-sized tickets.
 
-### Counters in IE8+
-
-Get the plugin working without the shim.
-
-### Shim for IE7
-
-Add the shim for including in IE7.
-
-#### Numbering with stand-alone polyfill
-#### Mimic styling of numbering form CSS counters in editor and raw
-#### Integrate creating and removing numbering in the editor
-#### 
-
-### Better header selection
-
-Modify the way headers work when using this plugin so that you can only mark an element as a header or not as a header. The heading starts at the same level as the previous heading.
-
-Then, the user will use the indent/outdent buttons to change the header size.
+* [Completed Issues Here](https://github.com/wymeditor/wymeditor/issues?labels=plugin-+stuctured+headings&page=1&state=closed)
+* (Incomplete Issues Here](https://github.com/wymeditor/wymeditor/issues?labels=plugin-+stuctured+headings&page=1&state=open)
 
 ### Add Table of Contents support
 
+[Issue 423](https://github.com/wymeditor/wymeditor/issues/423)
+
 Add the option to show a panel similar to the HTML panel at the top of the document that contains a Table of Contents based on the headers.
 If enabled, saving the xhtml will add a special `<div class="wym-table-of-contents">` at the top of the content. The TOC won't actually be visible in the editor, though.
+
+#### Add ability to automatically create heading anchors
+
+[Issue 397](https://github.com/wymeditor/wymeditor/issues/397)
+
+As part of the TOC, we must create/manage adding anchors to headings so that the TOC can link to them.
 
 ### Support changing an ordered list to headers
 
