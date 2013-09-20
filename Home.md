@@ -18,15 +18,6 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Customized Builds]]
 * [[Selection-Aware Toolbar]]
 
-## Plans/Ideas for 2.0
-
-* [[Expected Cursor Behavior]]
-* Target for [[Insertion Functions]]
-* Future: [[Plugin System Hooks]]
-* [[Dev Process Improvements]]
-* [[Roadmap]] 
-* [[Proposed Build Stack]]
-
 ## Ecosystem/Marketing TODO
 
 * Organize the documentation and remove things that should be on the wiki
