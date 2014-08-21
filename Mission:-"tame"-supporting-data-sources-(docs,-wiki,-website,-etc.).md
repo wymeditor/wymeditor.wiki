@@ -16,3 +16,7 @@ Disussion is at [#573](https://github.com/wymeditor/wymeditor/issues/573). Infor
  * The **optimal medium for each of the data types**.
  * Lean toward **low–maintenance mediums**.
  * Have data sources **under VCS**. Preferrably, the same VCS as the project itself. This does not apply to the liquid ones, like forums and brainstorming arenas.
+
+## Resources
+
+ * http://jacobian.org/writing/what-to-write/
