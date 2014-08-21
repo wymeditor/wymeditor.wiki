@@ -4,6 +4,8 @@ We currently have too many support resources and there's duplicity (of the worst
 
 Mission description: Make order!
 
+Disussion is at #573. Information is gathered in this page.
+
 ## Guiding Principles
 
  * A **report of the existing situation** will be made.
