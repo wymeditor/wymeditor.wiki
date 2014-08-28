@@ -21,6 +21,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 ## Tasks
 
 * [[Outsource wrapping of console to library]]
+* [[require.js]] compliance
 
 ## Ecosystem/Marketing TODO
 
