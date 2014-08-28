@@ -22,6 +22,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 
 * [[Outsource wrapping of console to library]]
 * [[require.js]] compliance
+* [[Move all table editing code to the plugin]]
 
 ## Ecosystem/Marketing TODO
 
