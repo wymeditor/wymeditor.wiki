@@ -18,6 +18,10 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Customized Builds]]
 * [[Selection-Aware Toolbar]]
 
+## Tasks
+
+* [[Outsource wrapping of console to library]]
+
 ## Ecosystem/Marketing TODO
 
 * Rebuild some of the current website pages at the correct places for SEO
