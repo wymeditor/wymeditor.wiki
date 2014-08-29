@@ -24,6 +24,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[require.js]] compliance
 * [[Move all table editing code to the plugin]]
 * [[Split up `WYMeditor.INIT_DIALOG`]]
+* [[Review Gecko's `_rawHtml`]]. It may be obsolete in some sense.
 
 ## Ecosystem/Marketing TODO
 
