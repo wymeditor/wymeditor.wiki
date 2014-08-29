@@ -17,6 +17,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Structured Heading Plugin]]
 * [[Customized Builds]]
 * [[Selection-Aware Toolbar]]
+* [[Split up `WYMeditor.INIT_DIALOG`]]
 
 ## Tasks
 
