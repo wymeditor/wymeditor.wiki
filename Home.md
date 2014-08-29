@@ -17,13 +17,13 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Structured Heading Plugin]]
 * [[Customized Builds]]
 * [[Selection-Aware Toolbar]]
-* [[Split up `WYMeditor.INIT_DIALOG`]]
 
 ## Tasks
 
 * [[Outsource wrapping of console to library]]
 * [[require.js]] compliance
 * [[Move all table editing code to the plugin]]
+* [[Split up `WYMeditor.INIT_DIALOG`]]
 
 ## Ecosystem/Marketing TODO
 
