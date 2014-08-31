@@ -26,6 +26,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Split up `WYMeditor.INIT_DIALOG`
 * Review Gecko's `_rawHtml`. It may be obsolete in some sense
 * Bind `update` to element by `data-*` attribute instead of class
+* System for handling support requests
 
 ## Ecosystem/Marketing TODO
 
