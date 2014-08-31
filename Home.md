@@ -21,10 +21,11 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 ## Tasks
 
 * [[Outsource wrapping of console to library]]
-* [[require.js]] compliance
-* [[Move all table editing code to the plugin]]
-* [[Split up `WYMeditor.INIT_DIALOG`]]
-* [[Review Gecko's `_rawHtml`]]. It may be obsolete in some sense.
+* require.js compliance
+* Move all table editing code to the plugin
+* Split up `WYMeditor.INIT_DIALOG`
+* Review Gecko's `_rawHtml`. It may be obsolete in some sense
+* Bind `update` to element by `data-*` attribute instead of class
 
 ## Ecosystem/Marketing TODO
 
