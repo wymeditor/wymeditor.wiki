@@ -26,6 +26,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Split up `WYMeditor.INIT_DIALOG`
 * Bind `update` to element by `data-*` attribute instead of class
 * System for handling support requests
+* [[Deprecate IE7]]
 
 ## Ecosystem/Marketing TODO
 
