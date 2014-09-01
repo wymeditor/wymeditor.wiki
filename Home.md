@@ -27,6 +27,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Bind `update` to element by `data-*` attribute instead of class
 * System for handling support requests
 * [[Deprecate IE7]]
+* [[Deprecate IE8]]
 
 ## Ecosystem/Marketing TODO
 
