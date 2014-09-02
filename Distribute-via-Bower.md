@@ -1,5 +1,7 @@
 # Distribute via Bower
 
+Currently, we use Bower for setting up of the development environment.
+
 It is our intention to distribute WYMeditor via Bower.
 
 ## Bower distribution will include only WYMeditor itself
