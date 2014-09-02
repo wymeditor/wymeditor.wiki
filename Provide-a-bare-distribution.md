@@ -11,6 +11,8 @@ Should we continue to provide a version with libraries included, as well?
  * Rangy
  * jquery.browser
 
+jQuery is a requirement and is not included.
+
 ## Rangy
 
 Rangy has a Bower package for a newer version of it, which WYMeditor does not yet support.
