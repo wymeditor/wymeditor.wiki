@@ -29,7 +29,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Deprecate IE7]]
 * [[Deprecate IE8]]
 * [[Source code line length]]
-* [[Distribute via Bower]]
+* [[Provide a bare distribution]]
 * [[Build Sphinx documentation via Grunt]]
 
 ## Ecosystem/Marketing TODO
