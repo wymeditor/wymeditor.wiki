@@ -1,0 +1,1 @@
+Perhaps using [`grunt-shell`](https://github.com/sindresorhus/grunt-shell).
