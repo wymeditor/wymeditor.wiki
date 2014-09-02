@@ -31,6 +31,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Source code line length]]
 * [[Provide a bare distribution]]
 * [[Build Sphinx documentation via Grunt]]
+* [[Upgrade Rangy Dependency]]
 
 ## Ecosystem/Marketing TODO
 
