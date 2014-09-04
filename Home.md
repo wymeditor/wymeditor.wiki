@@ -33,7 +33,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Build Sphinx documentation via Grunt]]
 * [[Upgrade Rangy Dependency]]
 * [[Consolidate version strings]]
-* [ReadTheDocs status badges](http://read-the-docs.readthedocs.org/en/latest/badges.html)
+* [[Badges for the read–me]]
 
 ## Ecosystem/Marketing TODO
 
