@@ -35,6 +35,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Consolidate version strings]]
 * [[Badges for the read–me]]
 * Use [`load-grunt-tasks`](https://github.com/sindresorhus/load-grunt-tasks)
+* [[Document documentation]]
 
 ## Ecosystem/Marketing TODO
 
