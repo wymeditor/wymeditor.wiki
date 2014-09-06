@@ -34,6 +34,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Upgrade Rangy Dependency]]
 * [[Consolidate version strings]]
 * [[Badges for the read–me]]
+* Use [`load-grunt-tasks`](https://github.com/sindresorhus/load-grunt-tasks)
 
 ## Ecosystem/Marketing TODO
 
