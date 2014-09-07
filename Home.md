@@ -39,6 +39,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Rewrite Selenium test suite in JavaScript]]
 * Review "Testing with Selenium" docs
 * [[Switch to ESLint]]
+* [[API docs from source code]]
 
 ## Ecosystem/Marketing TODO
 
