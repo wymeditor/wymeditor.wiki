@@ -36,7 +36,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Badges for the read–me]]
 * Use [`load-grunt-tasks`](https://github.com/sindresorhus/load-grunt-tasks)
 * [[Document documentation]]
-* Rewrite Selenium test suite in JavaScript
+* [[Rewrite Selenium test suite in JavaScript]]
 
 ## Ecosystem/Marketing TODO
 
