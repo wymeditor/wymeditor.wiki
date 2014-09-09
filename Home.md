@@ -40,6 +40,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Review "Testing with Selenium" docs
 * [[Switch to ESLint]]
 * [[API docs from source code]]
+* Review setting up dev env docs
 
 ## Ecosystem/Marketing TODO
 
