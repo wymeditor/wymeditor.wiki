@@ -41,6 +41,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Switch to ESLint]]
 * [[API docs from source code]]
 * Review setting up dev env docs
+* Watch, rebuild and LiveReload the docs
 
 ## Ecosystem/Marketing TODO
 
