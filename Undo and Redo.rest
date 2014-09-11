@@ -1,0 +1,27 @@
+##############################################
+Undo and Redo Feature Study and Planning Board
+##############################################
+
+*****************
+Existing Software
+*****************
+
+Implementations
+===============
+
+Time Travel
+-----------
+
+An undo implementation that uses `Om`_.
+
+Libraries
+=========
+
+Om
+--
+
+`Om`_, a `ClosureScript`_ interface to `Facebook React`_.
+
+.. _Om: https://github.com/swannodette/om
+.. _ClosureScript: https://github.com/clojure/clojurescript
+.. _Facebook React: https://facebook.github.io/react/
