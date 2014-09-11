@@ -1,0 +1,58 @@
+##############################################
+Undo and Redo Feature Study and Planning Board
+##############################################
+
+.. contents::
+
+*****************
+Existing Software
+*****************
+
+Implementations
+===============
+
+Time Travel
+-----------
+
+An undo implementation that uses `Om`_.
+
+Quill
+-----
+
+An editor with `undo/redo support <Quill undo redo>`_. 
+
+TinyMCE
+-------
+
+A popular editor with `undo/redo support <TinyMCE undo redo>`_.
+
+
+TinyMCE
+-------
+
+CKEditor
+--------
+
+A popular editor with `undo/redo support <CKEditor undo redo>`_.
+
+Libraries
+=========
+
+LazyJsonUndoRedo
+----------------
+
+A 'drop in' history handler with automatic undo/redo functionality for nested javascript objects, using ES6 Object.observe() or Polymer shim.
+
+https://github.com/azazdeaz/LazyJsonUndoRedo
+
+Om
+--
+
+`Om`_, a `ClosureScript`_ interface to `Facebook React`_.
+
+.. _CKEditor undo redo: https://github.com/ckeditor/ckeditor-dev/blob/master/plugins/undo/plugin.js
+.. _TinyMCE undo redo: https://github.com/tinymce/tinymce/blob/9dc4e7e7eb05a56dd9974020f1e3cf0ab31a13cf/js/tinymce/classes/UndoManager.js
+.. _Quill undo redo: https://github.com/quilljs/quill/blob/master/src/modules/undo-manager.coffee
+.. _Om: https://github.com/swannodette/om
+.. _ClosureScript: https://github.com/clojure/clojurescript
+.. _Facebook React: https://facebook.github.io/react/
