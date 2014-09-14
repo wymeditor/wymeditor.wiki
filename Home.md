@@ -42,6 +42,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[API docs from source code]]
 * Review setting up dev env docs
 * Watch, rebuild and LiveReload the docs
+* Remove docs from wiki
 
 ## Ecosystem/Marketing TODO
 
