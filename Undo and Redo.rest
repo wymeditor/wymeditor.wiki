@@ -46,7 +46,7 @@ Libraries
 Facebook React
 --------------
 
-`Dedicated wiki page <Facebook React>`_.
+`Dedicated wiki page <Undo-and-Redo/React>`_.
 
 LazyJsonUndoRedo
 ----------------
