@@ -14,7 +14,7 @@ Implementations
 Detect, Undo And Redo DOM Changes With Mutation Observers
 ---------------------------------------------------------
 
-`An article <Detect, Undo And Redo DOM Changes With Mutation Observers>`_.
+`An article <detect-undo-redo-with-mutation-observers_>`_.
 
 Time Travel
 -----------
@@ -61,4 +61,4 @@ Om
 .. _Om: https://github.com/swannodette/om
 .. _ClosureScript: https://github.com/clojure/clojurescript
 .. _Facebook React: https://facebook.github.io/react/
-.. _Detect, Undo And Redo DOM Changes With Mutation Observers: http://addyosmani.com/blog/mutation-observers/
+.. _detect-undo-redo-with-mutation-observers: http://addyosmani.com/blog/mutation-observers/
