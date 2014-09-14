@@ -1,0 +1,40 @@
+##############
+Facebook React
+##############
+
+`Facebook React`_ is defined as a "A JavaScript library for building user interfaces".
+
+While undo/redo is not within that definition, implementing React in WYMeditor may provide a backend for undo/redo and additional benefits for the future of WYMeditor.
+
+*****************************
+But I was taught not to react
+*****************************
+
+React's main facility is a shim between the JavaScript and the DOM, which is called The Virtual DOM ("VDOM" from now on).
+
+React allows building of interactive components, which can be then mounted arbitrarily within the real DOM.
+
+These components are never changed, in React. Instead of changing them, when a change is required, they are rebuilt from scratch.
+
+After they are rebuilt, a comparison is made between the last state of the VDOM and the new state of the VDOM.
+
+React then applies the resulting difference as a set of mutations to the real DOM.
+
+*****************************
+What React has for Undo/Redo?
+*****************************
+
+* VDOM
+* Comparing
+* Applying diffs
+
+This makes implementing undo/redo `rather concise`_. 
+
+********************************
+How will this work in WYMeditor?
+********************************
+
+?
+
+.. _Facebook React: https://facebook.github.io/react/
+.. _rather concise: http://prometheusresearch.github.io/react-forms/examples/undo.html
