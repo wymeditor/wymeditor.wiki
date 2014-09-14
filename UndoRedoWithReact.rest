@@ -34,7 +34,11 @@ This makes implementing undo/redo `rather concise`_.
 How will this work in WYMeditor?
 ********************************
 
-?
+While we may eventually want the document to be a React component, perhaps, as a first step, for the undo/redo implementation, we will use a React component that never mounts.
+
+Its state, along with selection, will be set using `replaceState` with each manipulation (native manipulations, like text, will be detected and registered reasonably, as well).
+
+Undo and redo will be a matter of replacing the document's contents with ``React.renderComponentToStaticMarkup`` and restoring selection.
 
 .. _Facebook React: https://facebook.github.io/react/
 .. _rather concise: http://prometheusresearch.github.io/react-forms/examples/undo.html
