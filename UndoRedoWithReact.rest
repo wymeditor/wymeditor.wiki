@@ -6,6 +6,8 @@ Facebook React
 
 While undo/redo is not within that definition, implementing React in WYMeditor may provide a backend for undo/redo and additional benefits for the future of WYMeditor.
 
+.. contents::
+
 *****************************
 But I was taught not to react
 *****************************
