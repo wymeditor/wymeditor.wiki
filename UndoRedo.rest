@@ -62,7 +62,7 @@ Om
 Handling changes by native code
 *******************************
 
-`Handling changes by native code <UndoRedoNativeChanges>`_.
+`Handling edits by native code <UndoRedoNativeEdits>`_.
 
 .. _CKEditor has undo redo: https://github.com/ckeditor/ckeditor-dev/blob/master/plugins/undo/plugin.js
 .. _TinyMCE has undo redo: https://github.com/tinymce/tinymce/blob/
