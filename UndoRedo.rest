@@ -58,11 +58,11 @@ Om
 
 `Om`_, a `ClosureScript`_ interface to `Facebook React`_.
 
-*********************
-Handling text changes
-*********************
+*******************************
+Handling changes by native code
+*******************************
 
-`Handling text changes <UndoRedoHandlingText>`_.
+`Handling changes by native code <UndoRedoNativeChanges>`_.
 
 .. _CKEditor has undo redo: https://github.com/ckeditor/ckeditor-dev/blob/master/plugins/undo/plugin.js
 .. _TinyMCE has undo redo: https://github.com/tinymce/tinymce/blob/
