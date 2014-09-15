@@ -1,5 +1,7 @@
 # Registering history points following native edits
 
+This is part of the [undo/redo specification](UndoRedo).
+
 A `registerHistoryPoint` function will register a history point.
 
 A `registerPossibleHistoryPoint` will wrap around and will call only if a change has been made, according to comparison. This document describes when `registerPossibleHistoryPoint` will be called, following edits which are performed by native browser code (in contrast with edits through the DOM API).
