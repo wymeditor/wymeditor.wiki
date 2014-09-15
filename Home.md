@@ -23,7 +23,6 @@ All other resources are listed in the [WYMeditor website](http://wymeditor.githu
 * [[Deprecate IE8]]
 * [[Source code line length]]
 * [[Provide a bare distribution]]
-* [[Build Sphinx documentation via Grunt]]
 * [[Upgrade Rangy Dependency]]
 * [[Consolidate version strings]]
 * Use [`load-grunt-tasks`](https://github.com/sindresorhus/load-grunt-tasks)
