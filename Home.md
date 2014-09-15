@@ -1,25 +1,18 @@
-## You seem lost. Is everything OK?
+# WYMeditor wiki
 
 This wiki is for the development team to spec out and brainstorm on features, process improvements and other proposals for the development of WYMeditor itself. 
 
-Anyone else is probably looking for:
-* The [WYMeditor website](http://wymeditor.github.io/wymeditor/)
-* The [WYMeditor documentation](http://wymeditor.readthedocs.org/)
+All other resources are listed in the [WYMeditor website](http://wymeditor.github.io/wymeditor/).
 
-We do love having you around though, and it was good seeing you. Don't be a stranger, now! Say hi at one of these places:
-
-* On the [Issue Tracker](https://github.com/wymeditor/wymeditor/issues)
-* On the [WYMeditor forums](http://community.wymeditor.org)
-* In the `#wymeditor` room on freenode IRC
-
-## Feature Proposals
+## Specifications
 
 * [[Structured Heading Plugin]]
 * [[Customized Builds]]
 * [[Selection-Aware Toolbar]]
-
-## Tasks
-
+* Rebuild some of the current website pages at the correct places for SEO
+* Get the github.io website to live at wymeditor.org
+* Update the list of plugins, skins and CMS/Framework tools
+* Help RefineryCMS get off their forked version
 * [[Outsource wrapping of console to library]]
 * require.js compliance
 * Move all table editing code to the plugin
@@ -46,9 +39,3 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * [[Modularize the code]]
 * Generate readme from docs, rather than the opposite (currently, the about page in the docs is generated from the readme).
 
-## Ecosystem/Marketing TODO
-
-* Rebuild some of the current website pages at the correct places for SEO
-* Get the github.io website to live at wymeditor.org
-* Update the list of plugins, skins and CMS/Framework tools
-* Help RefineryCMS get off their forked version
