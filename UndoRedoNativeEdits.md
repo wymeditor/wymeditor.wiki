@@ -1,6 +1,6 @@
 # Registering history points following native edits
 
-This is part of the [undo/redo specification](UndoRedo).
+This is part of the [undo/redo specification](UndoRedo#handling-edits-by-native-code).
 
 A `registerHistoryPoint` function will register a history point.
 
