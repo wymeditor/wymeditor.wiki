@@ -5,7 +5,7 @@ This wiki is for the development team to spec out and brainstorm on features, pr
 All other resources are listed in the [WYMeditor website](http://wymeditor.github.io/wymeditor/).
 
 ## Specifications
-
+* [[UndoRedo]]
 * [[Structured Heading Plugin]]
 * [[Customized Builds]]
 * [[Selection-Aware Toolbar]]
