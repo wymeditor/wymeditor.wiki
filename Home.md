@@ -44,6 +44,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Watch, rebuild and LiveReload the docs
 * Remove docs from wiki
 * [[Modularize the code]]
+* Generate readme from docs, rather than the opposite (currently, the about page in the docs is generated from the readme).
 
 ## Ecosystem/Marketing TODO
 
