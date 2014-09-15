@@ -58,9 +58,9 @@ Om
 
 `Om`_, a `ClosureScript`_ interface to `Facebook React`_.
 
-*******************************
-Handling changes by native code
-*******************************
+*****************************
+Handling edits by native code
+*****************************
 
 `Handling edits by native code <UndoRedoNativeEdits>`_.
 
