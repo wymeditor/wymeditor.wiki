@@ -28,7 +28,6 @@ All other resources are listed in the [WYMeditor website](http://wymeditor.githu
 * [[Consolidate version strings]]
 * [[Badges for the read–me]]
 * Use [`load-grunt-tasks`](https://github.com/sindresorhus/load-grunt-tasks)
-* [[Document documentation]]
 * [[Rewrite Selenium test suite in JavaScript]]
 * Review "Testing with Selenium" docs
 * [[Switch to ESLint]]
