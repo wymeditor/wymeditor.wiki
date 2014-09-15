@@ -18,7 +18,6 @@ All other resources are listed in the [WYMeditor website](http://wymeditor.githu
 * Move all table editing code to the plugin
 * Split up `WYMeditor.INIT_DIALOG`
 * Bind `update` to element by `data-*` attribute instead of class
-* System for handling support requests
 * [[Deprecate IE7]]
 * [[Deprecate IE8]]
 * [[Source code line length]]
