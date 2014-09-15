@@ -30,6 +30,12 @@ What React has for Undo/Redo?
 
 This makes implementing undo/redo `rather concise`_. 
 
+**************************
+Question in Stack Overflow
+**************************
+
+Here's a `question in Stack Overflow`_ regarding this.
+
 ********************************
 How will this work in WYMeditor?
 ********************************
@@ -42,3 +48,4 @@ Undo and redo will be a matter of replacing the document's contents with ``React
 
 .. _Facebook React: https://facebook.github.io/react/
 .. _rather concise: http://prometheusresearch.github.io/react-forms/examples/undo.html
+.. _question in Stack Overflow: https://stackoverflow.com/questions/25847489/implementing-undo-redo-in-wymeditor-using-react
