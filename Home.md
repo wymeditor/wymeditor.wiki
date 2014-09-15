@@ -43,6 +43,7 @@ We do love having you around though, and it was good seeing you. Don't be a stra
 * Review setting up dev env docs
 * Watch, rebuild and LiveReload the docs
 * Remove docs from wiki
+* [[Modularize the code]]
 
 ## Ecosystem/Marketing TODO
 
