@@ -14,7 +14,7 @@ So, the first thing I have in mind is whether the DOM could be converted to [min
 
 But, that is silly. Because if we convert to an HTML string, then we may as well keep the history as an HTML string and that's that. In this case, I don't see use for `minidom`. In this case, `object-history` should have some string diffing mechanism integrated. Currently, it simply replaces strings which are not equal.
 
-The plan for the initial implementation is:
+## Plan for initial implementation
 
 1. `.getCurrentState` (if you can think of a better name, go for it)
 1. `.addHistory` (which calls `.getCurrentState`, and then uses `object-history`)
