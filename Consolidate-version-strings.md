@@ -5,7 +5,6 @@ We have the project's version string written in several files:
  * `package.json`
  * `docs/conf.py`
  * `bower.json`
- * `_config.yml`
 
 There should be "one source of truth" for this project's version.
 
