@@ -25,7 +25,6 @@ All other resources are listed in the [WYMeditor website](http://wymeditor.githu
 * Use [`load-grunt-tasks`](https://github.com/sindresorhus/load-grunt-tasks)
 * [[Rewrite Selenium test suite in JavaScript]]
 * Review "Testing with Selenium" docs
-* [[Switch to ESLint]]
 * [[API docs from source code]]
 * Review setting up dev env docs
 * Watch, rebuild and LiveReload the docs
