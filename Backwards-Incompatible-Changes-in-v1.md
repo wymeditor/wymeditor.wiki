@@ -1,4 +1,6 @@
-## Very Likely To Affect You
+This page describes the backwards incompatible changes in v1.
+
+## High Impact Backwards Incompatible Changes
 
 ### Semantic Versioning
 
@@ -11,6 +13,15 @@ From this release onwards, versioning is according to
 
 This 8 year old browser was a *pain to maintain* (pun intended) for.
 No longer supported. [#679](https://github.com/wymeditor/wymeditor/pull/679).
+
+### Internet Explorer 8 Requires Shims
+
+Some shimmable ES5 features are now used in the code.
+So for IE8, some shims are required.
+We use, test with, and recommend
+[es5-shim](https://github.com/es-shims/es5-shim)
+(both shims and shams)
+([#680](https://github.com/wymeditor/wymeditor/pull/680)).
 
 ### No jQuery-migrate
 
@@ -32,6 +43,18 @@ jQuery-migrate is no longer required (and no longer included, of course).
   With `editor.rawHtml`, contrary to `editor.html`, the contents are not passed through the parser
   for cleanups and corrections. Instead, they are set or got, exactly as
   they are.
+
+### Test Your Dialogs
+
+The `wym.dialog` method has a new signature.
+It is supposed to backwards compatible
+but it is strongly recommended that
+existing implementations will be
+modified to use the new signature
+or, at least, tested.
+
+Also, dialogs cannot be opened using the `exec` method.
+Use the `wym.dialog` method, instead.
 
 ### Plugins Should Register Modifications
 
@@ -159,7 +182,7 @@ before the editor is initialized.
 
 * `langPath`
 
-## The rest of them
+## Low Impact Backwards Incompatible Changes
 
 * `WYMeditor.editor.switchTo` no longer sets the caret into the
   switched element by default.
@@ -179,19 +202,7 @@ before the editor is initialized.
   ``editor.setSingleSelectionRange`` is no longer public API.
 * [#620](https://github.com/wymeditor/wymeditor/pull/620)
   `editor.rawHtml` no longer calls `editor.prepareDocForEditing`.
-
 * [#639](https://github.com/wymeditor/wymeditor/pull/639)
   * The `jQueryPath` option was removed.
   * The `wym._index` editor instance property is removed.
   * Removed `wym.wrap` and `wym.unwrap` editor methods.
-  * Dialogs cannot be opened using the `exec` method. Use the `dialog` method,
-    instead.
-  * Changes in `wym.dialog` method. Existing custom dialogs should still work,
-    but it is recommended that existing custom dialogs be rewritten using the
-    new `wym.dialog` API (see API documentation) or at least that they be
-    tested.
-* [#680](https://github.com/wymeditor/wymeditor/pull/680)
-  For IE8 support, some shimmable ES5 features are now required.
-  We test using [es5-shim](https://github.com/es-shims/es5-shim)
-  (including the shams).
-  Here are [examples](https://github.com/wymeditor/wymeditor/pull/680/files).
