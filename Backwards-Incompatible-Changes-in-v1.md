@@ -7,7 +7,7 @@ This page describes the backwards incompatible changes in v1.
 From this release onwards, versioning is according to
 [Semantic Versioning](http://semver.org/) 2.
 
-### Internet Explorer 7 not supported
+### Internet Explorer 7 Not Supported
 
 > "It’s faster, easier, and more secure than Internet Explorer 6"
 
